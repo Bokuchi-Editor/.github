@@ -1,24 +1,63 @@
 ![Bokuchi](../image/bokuchi_oss.png)
 
-"Bokuchi" is a lightweight, cross-platform markdown editor.
+> A lightweight, cross-platform Markdown editor — fast, native, and open source.
 
-# Overview
+# Welcome to Bokuchi
 
-This editor is a lightweight markdown editor built with Rust and React, designed specifically for editing Markdown files. It provides a clean, fast, and intuitive writing experience with cross-platform support. Contributions are always welcome!
+This organization is the home of **[Bokuchi](https://bokuchi.com)**, a free and open-source Markdown editor designed to make writing fast, focused, and beautiful on every desktop platform.
 
-## Key Features
+We believe great writing tools should be:
 
-- **Lightweight & Fast**: Built with Rust for optimal performance
-- **Cross-Platform**: Works seamlessly across Windows, macOS, and Linux
-- **Modern UI**: Clean React-based interface for an intuitive editing experience
-- **Multi-Language Support**: Available in 14 different languages
-- **Markdown-Focused**: Optimized specifically for Markdown editing workflows
-- **Open Source**: Community-driven development with transparent contribution process
+- **Fast** — instant startup, snappy on every keystroke
+- **Native** — feels at home on Windows, macOS, and Linux
+- **Open** — no telemetry, no lock-in, no subscription
 
+---
 
-## Supported Languages
+## About Bokuchi
 
-Bokuchi supports 14 languages for the user interface:
+- Repository: [github.com/Bokuchi-Editor/bokuchi](https://github.com/Bokuchi-Editor/bokuchi)
+- Official site: [bokuchi.com](https://bokuchi.com)
+- User guide: [doc.bokuchi.com](https://doc.bokuchi.com/)
+
+Bokuchi is built with **Tauri** (Rust) and **React** — combining the lightweight performance of a native binary with a modern, intuitive UI. The result is a Markdown editor that starts in a blink, stays out of your way, and gives you the rich features you'd expect from a heavyweight IDE.
+
+### Why Bokuchi?
+
+- **Lightweight & fast** — Powered by Tauri, the binary stays small and memory-efficient
+- **Truly cross-platform** — Native apps for Windows, macOS, and Linux
+- **Writer-first UX** — Live preview, synchronized scrolling, and a clean workspace
+- **Rich Markdown** — KaTeX math, Mermaid diagrams, GitHub-style task lists, code highlighting, tables
+- **Multi-file tabs** — Edit several documents at once, with state restored on next launch
+- **Powerful search** — Floating search panel with match highlighting, navigation, and replace
+- **Themes** — Default, Dark, Pastel, Vivid, and Darcula
+- **Variable system** — Reusable values defined locally per file or globally across the app
+- **HTML export** — Standalone export with inlined CSS for portable sharing
+- **Internationalized** — UI available in 14 languages
+- **Auto-save & state persistence** — Your work is always safe and exactly where you left it
+- **Offline & private** — Runs entirely on your machine, no telemetry
+- **Free & open source** — MIT-licensed, community-driven
+
+### Get started
+
+- Download the latest release at **[bokuchi.com](https://bokuchi.com)**
+- Read the user guide at **[doc.bokuchi.com](https://doc.bokuchi.com/)**
+- Browse the source at **[github.com/Bokuchi-Editor/bokuchi](https://github.com/Bokuchi-Editor/bokuchi)**
+
+---
+
+## Contributing
+
+Bokuchi is built in the open and contributions of every kind are welcome:
+
+- **Bug reports** — open an issue on the [Bokuchi repository](https://github.com/Bokuchi-Editor/bokuchi/issues)
+- **Feature requests** — share your ideas on the issue tracker
+- **Translations** — improve existing locales or add new ones
+- **Code** — pull requests are always welcome
+
+### Supported languages
+
+Bokuchi currently ships with 14 UI languages:
 
 | Language              | Code      | Native Name        |
 | --------------------- | --------- | ------------------ |
@@ -37,4 +76,4 @@ Bokuchi supports 14 languages for the user interface:
 | Indonesian            | `id`      | Bahasa Indonesia   |
 | Vietnamese            | `vi`      | Tiếng Việt         |
 
-**Please submit a pull request if you find any translation errors.**
+Found a translation issue or want to add a new language? **Pull requests are warmly welcomed.**
